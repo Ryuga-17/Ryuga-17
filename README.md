@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=AI+Systems+Engineer;Computer+Vision;Robotics;Product+Builder" alt="Typing SVG" /></a>
 
-**Applied Scientist Intern @ Amazon | B.Tech @ NIT Rourkela**
+**B.Tech @ NIT Rourkela**
 
 <br>
 
@@ -54,7 +54,6 @@ profile = {
 
 ## 🏆 Highlights
 
-*   **Amazon Applied Scientist Intern** – *Current*
 *   **Amazon ML Summer School** – *Cohort Member*
 *   **Samsung Solve for Tomorrow** – *Finalist*
 *   **Flipkart GRID** – *Semifinalist*
